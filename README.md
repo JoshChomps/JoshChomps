@@ -21,9 +21,10 @@ Most of what I write is Python, with C++, Rust and TypeScript when the job needs
 
 | Project | What it is |
 |---|---|
-| [**Kinesis**](https://github.com/JoshChomps/Kinesis) | Hardware co-design research framework for extreme sub-2-bit inference & training. Fuses online Kronecker Walsh-Hadamard rotations with branchless PTX Tensor Core unpackers, in-SRAM QAT, 256-bit AVX2 T-MAC GotoBLAS kernels, and closed-loop heterogeneous CPU/GPU/memory runtimes. |
-| [**Kairo**](https://github.com/JoshChomps/Kairo) | An MCP server that turns a described circuit into a checked KiCad schematic. Every voltage and current is worked out twice, by cited formulas and by ngspice/Xyce simulation, and anything unchecked is marked unverified. |
-| [**7_DOF_Arm**](https://github.com/JoshChomps/7_DOF_Arm) | A mostly 3D-printed, 7-axis desk arm with swappable end effectors. Modelled and checked in Fusion by script, with a software digital twin running in simulation. |
+| [**Kinesis**](https://github.com/JoshChomps/Kinesis) | Hardware co-design research framework for extreme sub-2-bit inference & training. Fuses online Kronecker Walsh-Hadamard rotations with branchless PTX Tensor Core unpackers, in-SRAM QAT, 256-bit AVX2 T-MAC GotoBLAS kernels, and closed-loop heterogeneous CPU/GPU/memory runtimes. TLDR: Speeds up your hardware by unlocking some math! |
+| [**Kairo**](https://github.com/JoshChomps/Kairo) | An MCP server that turns a described circuit into a checked KiCad schematic. Every voltage and current is worked out twice, by cited formulas and by ngspice/Xyce simulation, and anything unchecked is marked unverified. Your very own circuit board checker! |
+| [**7_DOF_Arm**](https://github.com/JoshChomps/7_DOF_Arm) | A mostly 3D-printed, 7-axis desk arm with swappable end effectors. Modelled and checked in Fusion by script, with a software digital twin running in simulation. Currently being built. |
+| [**Liquor-compass**](https://github.com/JoshChomps/Liquor-Compass) | A liquor compass for a relaxing outing. Fun little hardware project. |
 
 ### Vision
 
